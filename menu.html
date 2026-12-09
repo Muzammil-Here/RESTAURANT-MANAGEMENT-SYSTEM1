@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Menu - Foodies Restaurant</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-menu">
+
+    <header>
+        <h2>Foodies Restaurant</h2>
+
+        
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            Foodies Restaurant
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#restaurantNavbar"
+                aria-controls="restaurantNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="restaurantNavbar">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="order.html">Order</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservation</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="admin-login.html">Admin</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+    </header>
+
+    <section class="featured">
+
+        <h1>Our Food Menu</h1>
+        <p>Explore our delicious food items!</p>
+
+        <button onclick="showCategory('all')">All</button>
+        <button onclick="showCategory('starter')">Starters</button>
+        <button onclick="showCategory('main')">Main Course</button>
+        <button onclick="showCategory('dessert')">Desserts</button>
+        <button onclick="showCategory('drink')">Drinks</button>
+
+        <div class="row" id="menuItems">
+
+          
+<div class="col-md-4 mb-4" data-category="starter">
+    <div class="card h-100 shadow-sm">
+        <img src="image/wings.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Chicken Wings</h5>
+
+            <p class="card-text">
+                Crispy and delicious chicken wings.
+            </p>
+
+            <h5 class="text-success">Rs. 500</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+            
+                     
+<div class="col-md-4 mb-4" data-category="starter">
+    <div class="card h-100 shadow-sm">
+        <img src="image/fries.jpg"
+     class="card-img-top"
+     alt="Loaded fries"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Loaded fries</h5>
+
+            <p class="card-text">
+                Crispy and loaded mayo fries.
+            </p>
+
+            <h5 class="text-success">Rs. 500</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+            
+                     
+<div class="col-md-4 mb-4" data-category="main">
+    <div class="card h-100 shadow-sm">
+        <img src="image/biryani.jpg"
+     class="card-img-top"
+     alt="beef biryani"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Beef biryani</h5>
+
+            <p class="card-text">
+                Spicy and juicy beef biryani.
+            </p>
+
+            <h5 class="text-success">Rs. 900</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+                       
+<div class="col-md-4 mb-4" data-category="main">
+    <div class="card h-100 shadow-sm">
+        <img src="image/sandwich.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Special sandwich</h5>
+
+            <p class="card-text">
+                Loaded cheesy and crispy sandwich
+            </p>
+
+            <h5 class="text-success">Rs. 650</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+                      
+<div class="col-md-4 mb-4" data-category="main">
+    <div class="card h-100 shadow-sm">
+        <img src="image/biryani.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Chicken Biryani</h5>
+
+            <p class="card-text">
+            Traditional spicy chicken biryani
+            </p>
+
+            <h5 class="text-success">Rs. 500</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+                     
+<div class="col-md-4 mb-4" data-category="main">
+    <div class="card h-100 shadow-sm">
+        <img src="image/burger.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Chicken Burger</h5>
+
+            <p class="card-text">
+                Crispy and delicious chicken burger
+            </p>
+
+            <h5 class="text-success">Rs. 450</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+                     
+<div class="col-md-4 mb-4" data-category="main">
+    <div class="card h-100 shadow-sm">
+        <img src="image/pizza.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Pizza</h5>
+
+            <p class="card-text">
+                Cheesy pizza with delicious topping
+            </p>
+
+            <h5 class="text-success">Rs. 1200</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+                      
+<div class="col-md-4 mb-4" data-category="dessert">
+    <div class="card h-100 shadow-sm">
+        <img src="image/cake.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Chocolate cake</h5>
+
+            <p class="card-text">
+                Soft and delicious chocolate cake
+            </p>
+
+            <h5 class="text-success">Rs. 300</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+                       
+<div class="col-md-4 mb-4" data-category="dessert">
+    <div class="card h-100 shadow-sm">
+        <img src="image/ice1.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Chocolate icecream</h5>
+
+            <p class="card-text">
+                Creamy and soft choco ice cream
+            </p>
+
+            <h5 class="text-success">Rs. 200</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+                       
+<div class="col-md-4 mb-4" data-category="dessert">
+    <div class="card h-100 shadow-sm">
+        <img src="image/ice2.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Strawberry ice cream</h5>
+
+            <p class="card-text">
+               creamy and soft strawberry icecream
+            </p>
+
+            <h5 class="text-success">Rs. 200</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+                     
+<div class="col-md-4 mb-4" data-category="drink">
+    <div class="card h-100 shadow-sm">
+        <img src="image/juice.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Juice</h5>
+
+            <p class="card-text">
+                Fresh juice
+            </p>
+
+            <h5 class="text-success">Rs. 100</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+                      
+<div class="col-md-4 mb-4" data-category="drink">
+    <div class="card h-100 shadow-sm">
+        <img src="image/coffee.jpg"
+     class="card-img-top"
+     alt="Chicken Wings"
+     style="height: 200px; object-fit: cover;">
+
+        <div class="card-body">
+            <h5 class="card-title">Coffee</h5>
+
+            <p class="card-text">
+                Creamy and milky coffee
+            </p>
+
+            <h5 class="text-success">Rs. 250</h5>
+
+            <a href="order.html" class="btn btn-primary">
+                Order Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Foodies Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

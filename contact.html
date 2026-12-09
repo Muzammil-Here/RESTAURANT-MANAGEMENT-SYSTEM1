@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Foodies Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-contact">
+
+<header>
+    <h1>Foodies Restaurant</h1>
+
+   
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            Foodies Restaurant
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#restaurantNavbar"
+                aria-controls="restaurantNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="restaurantNavbar">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="order.html">Order</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservation</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="admin-login.html">Admin</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+</header>
+
+<section class="hero">
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you!</p>
+</section>
+
+<div class="contact-container">
+
+    <div class="contact-card">
+        <h2>Get In Touch</h2>
+
+        <p><strong>Address:</strong> Karachi, Pakistan</p>
+        <p><strong>Phone:</strong> 03351127962,02133455621</p>
+        <p><strong>Email:</strong> foodiesrestaurant@gmail.com</p>
+        <p><strong>Opening Hours:</strong> 12 AM - 11 PM</p>
+    </div>
+
+    <div class="contact-card">
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="sendMessage(event)">
+
+            <label>Your Name:</label>
+            <input type="text" id="contactName" required>
+
+            <label>Your Email:</label>
+            <input type="email" id="contactEmail" required>
+
+            <label>Your Message:</label>
+            <textarea id="contactMessage" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="contactResponse"></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Foodies Restaurant. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
